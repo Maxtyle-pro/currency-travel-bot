@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Local database/runtime files
+traveler_wallet.db
+*.sqlite
+*.sqlite3
+
+# IDE/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
